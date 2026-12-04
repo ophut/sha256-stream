@@ -1,0 +1,13 @@
+[package]
+name = "sha256-stream"
+version = "0.1.0"
+edition = "2021"
+authors = ["L. Ribeiro"]
+description = "Streaming SHA-256 hasher for files and standard input"
+license = "MIT"
+
+[lib]
+name = "sha256stream"
+path = "src/lib.rs"
+
+[dependencies]
